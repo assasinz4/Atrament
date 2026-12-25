@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>Atrament</AssemblyName>
+    <Version>0.9.8-preview</Version>
+    <Company>Project Serein</Company>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Core/Core.csproj" />
+    <AvaloniaResource Include="InterfacePreviews/*.png" />
+    <PackageReference Include="Docnet.Core" Version="2.6.0" />
+    <PackageReference Include="WeCantSpell.Hunspell" Version="7.0.1" />
+    <Content Include="Dictionaries/**/*" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <PackageReference Include="Avalonia.Desktop" Version="12.0.3" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.0.3" />
+    <PackageReference Include="Avalonia.Fonts.Inter" Version="12.0.3" />
+  </ItemGroup>
+</Project>

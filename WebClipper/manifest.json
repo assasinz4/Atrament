@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "Atrament Clipper",
+  "version": "0.9.0",
+  "description": "Copy selected text or the current article to Atrament through the local clipboard.",
+  "permissions": ["activeTab","scripting","clipboardWrite"],
+  "action": {"default_popup":"popup.html"}
+}
